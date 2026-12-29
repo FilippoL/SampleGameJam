@@ -21,4 +21,4 @@ Not verified. Open the folder in Unity and load `Assets/MainScene.unity`.
 
 ## Credits
 
-Made by the GitHub users andrewwatson777, Chris (hargrove.chris91) and FilippoL.
+Made by the GitHub users andrewwatson777, Chris and FilippoL.
